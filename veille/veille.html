@@ -3,13 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../style.css"> 
-    <title>Veille Technologique - KANTE Cheick</title>
+    <meta name="description" content="Présentation de ma démarche de veille technologique et de mes sujets suivis dans le cadre de mon BTS SIO SISR.">
+    <link rel="stylesheet" href="../style.css">
+    <title>Veille technologique - KANTE Cheick</title>
+    <style>
+        /* Styles de la rubrique Veille : indépendants des sujets qui seront ajoutés. */
+        .veille-hub { --v-blue:#0039CC; --v-light:#7896E8; --v-navy:#172C50; --v-dark:#333333; --v-white:#FFFFFF; --v-soft:#F5F5F5; width:min(1120px, calc(100% - 32px)); margin:0 auto; padding:28px 0 76px; }
+        .veille-hub *, .veille-hub *::before, .veille-hub *::after { box-sizing:border-box; }
+        .veille-hub .vh-hero { text-align:left; padding:42px 0 37px; }
+        .veille-hub .vh-kicker { display:block; margin:0 0 12px; color:var(--v-light); font-size:.82rem; font-weight:700; letter-spacing:.11em; text-transform:uppercase; }
+        .veille-hub .vh-hero h1 { margin:0 0 14px; color:var(--v-white); font-size:clamp(2rem,4.5vw,3.2rem); line-height:1.16; }
+        .veille-hub .vh-lead { margin:0; max-width:770px; color:var(--v-white); opacity:.95; font-size:1.08rem; line-height:1.75; }
+        .veille-hub .vh-panel { background:var(--v-white); border-radius:16px; box-shadow:0 12px 30px rgba(8,24,51,.10); padding:30px 34px; margin:0 0 24px; color:var(--v-dark); }
+        .veille-hub .vh-panel h2 { font-size:clamp(1.42rem,2.5vw,1.85rem); line-height:1.3; color:var(--v-navy); margin:0 0 15px; }
+        .veille-hub .vh-panel h3 { color:var(--v-navy); font-size:1.04rem; margin:0 0 8px; }
+        .veille-hub .vh-panel p { margin:0 0 13px; line-height:1.72; }
+        .veille-hub .vh-panel p:last-child { margin-bottom:0; }
+        .veille-hub .vh-overline { display:block; color:var(--v-blue); font-size:.75rem; letter-spacing:.08em; text-transform:uppercase; font-weight:750; margin-bottom:9px; }
+        .veille-hub .vh-definition { border-top:4px solid var(--v-blue); }
+        .veille-hub .vh-benefits { margin:18px 0 0; padding-left:22px; }
+        .veille-hub .vh-benefits li { margin:9px 0; line-height:1.65; }
+        .veille-hub .vh-steps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin-top:20px; }
+        .veille-hub .vh-step { border-radius:12px; background:var(--v-soft); padding:19px 17px; }
+        .veille-hub .vh-step-number { width:34px; height:34px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; background:var(--v-blue); color:var(--v-white); font-weight:750; margin-bottom:13px; }
+        .veille-hub .vh-step p { font-size:.95rem; line-height:1.65; }
+        .veille-hub .vh-sources { display:flex; flex-wrap:wrap; gap:10px; list-style:none; padding:0; margin:19px 0 0; }
+        .veille-hub .vh-sources li { color:var(--v-navy); background:#EFF3FF; border:1px solid #D8E2FC; border-radius:999px; padding:8px 13px; font-size:.9rem; }
+        .veille-hub .vh-topic-heading { color:var(--v-white); margin:38px 0 15px; font-size:clamp(1.5rem,3vw,2rem); }
+        .veille-hub .vh-topic-intro { color:var(--v-white); max-width:750px; line-height:1.7; margin:0 0 22px; }
+        /* Chaque nouvel article.vh-topic-card constitue un nouveau « slot » de veille. */
+        .veille-hub .vh-topic-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr)); gap:20px; align-items:stretch; }
+        .veille-hub .vh-topic-card { min-width:0; background:var(--v-white); border:1px solid #D8E2FC; border-radius:16px; padding:26px; display:flex; flex-direction:column; gap:13px; box-shadow:0 10px 26px rgba(8,24,51,.10); }
+        .veille-hub .vh-topic-label { width:fit-content; padding:6px 10px; background:#EFF3FF; border-radius:999px; color:var(--v-blue); font-size:.78rem; font-weight:750; }
+        .veille-hub .vh-topic-card h3 { color:var(--v-navy); margin:0; font-size:1.4rem; line-height:1.3; }
+        .veille-hub .vh-topic-card p { margin:0; line-height:1.65; color:var(--v-dark); }
+        .veille-hub .vh-topic-card .vh-question { border-left:3px solid var(--v-light); padding-left:12px; font-size:.92rem; }
+        .veille-hub .vh-topic-link { display:inline-flex; align-items:center; justify-content:center; align-self:flex-start; margin-top:auto; background:var(--v-blue); color:#fff!important; text-decoration:none; border-radius:9px; padding:11px 18px; font-size:.94rem; font-weight:700; transition:background .15s ease,transform .15s ease; }
+        .veille-hub .vh-topic-link:hover, .veille-hub .vh-topic-link:focus-visible { background:var(--v-navy); transform:translateY(-1px); }
+        .veille-hub .vh-note { color:#E9EEFF; font-size:.92rem; line-height:1.65; margin:19px 0 0; }
+        @media (max-width:800px) { .veille-hub .vh-steps { grid-template-columns:1fr; } .veille-hub .vh-hero { padding:28px 0 32px; } .veille-hub .vh-panel { padding:24px 20px; } }
+        @media (prefers-reduced-motion:reduce) { .veille-hub .vh-topic-link { transition:none; } }
+    </style>
 </head>
 <body>
     <div class="background"></div>
 
-    <header>
+<header>
         <nav class="menu">
             <div class="nav-logo">KANTE Cheick Omar</div>
             <ul>
@@ -23,79 +62,64 @@
         </nav>
     </header>
 
-    <main>
-        <div class="introduction">
-            <h1>Ma Veille Technologique</h1>
-            <p>Analyse des évolutions majeures du secteur IT impactant les métiers de l'infrastructure et de la cybersécurité.</p>
-        </div>
-        <div class="presentation">
-            <h5>Qu'est-ce que la veille technologique ?</h5>
-            <p>Une veille est une activité de surveillance et d'analyse des évolutions sur un secteur donné.<br>Tout au long de mon BTS, je me suis chargé de suivre les avancées technologiques dans les domaines de l'infrastructure et de la cybersécurité.<br>La veille permet de rester informé et de garder une capacité d'adaptation et d'anticipation vis à vis des enjeux actuels.</p>
-            <p><br>Pour effectuer ma veille j'utilises : </p>
-            <ul style="list-style-type: none; padding-left: 0;">
-                <li><strong>Feedly</strong> : Agrégateur de flux RSS pour suivre les actualités de sites spécialisés.</li>
-                <li><strong>Le Monde Informatique</strong> : L'actualité, les dossiers, les chroniques et les tendances IT au service des métiers et des professionnels de l'informatique.</li>
-                <li><strong>L'informaticien</strong> : Le premier portail d'informations et d'actualité destinés aux responsables informatiques.</li>
-                <li><strong>Presse LinkedIn</strong> : Suivi des publications et des actualités</li>
-                           <li><strong>YouTube</strong> : Grâce à des chaînes spécialisées</li>
-        </div>
+    <main class="veille-hub">
+        <section class="vh-hero" aria-labelledby="titre-veille">
+            <span class="vh-kicker">BTS SIO · Option SISR</span>
+            <h1 id="titre-veille">Ma veille technologique</h1>
+            <p class="vh-lead">Dans le domaine informatique, les technologies et les pratiques évoluent constamment. Cette rubrique présente ma démarche de veille et les sujets que j'ai choisi d'approfondir au fil de ma formation et de mon expérience professionnelle.</p>
+        </section>
 
-        <h2 style="text-align:center; color:#ffffff; margin-top:50px;">IA & SÉCURITÉ DES SYSTÈMES</h2>
-        <div class="divider"></div>
-        <section class="options-container">
-            <div class="card">
-                <h3>Deepfake et Orange</h3>
-                <img src="Orange-DeepFake_01.jpg" alt="Image illustrant la détection de deepfakes par Orange Business" style="width:auto; height:auto; margin-bottom:10px;">
-                <p>Face à la montée des deepfakes et des risques d’usurpation d’identité, Orange Business renforce ses solutions de communication en intégrant des outils de détection automatisée capables d’identifier les contenus manipulés en temps réel.</p>
-                <a href="https://www.linformaticien.com/magazine/cybersecurite/64683-orange-business-integre-la-detection-de-deepfakes.html" target="_blank" class="bouton" style="padding: 5px 15px; font-size: 0.8rem;">Lire l'article</a>
-            </div>
-            <div class="card">
-                <h3>L'IA Générale (AGI)</h3>
-                <img src="agi.jpg" alt="Image illustrant l'intelligence artificielle générale (AGI)" style="width:auto; height:auto; margin-bottom:10px;">
-                <p>L’intelligence artificielle générale (AGI), souvent considérée comme une IA capable d’égaler ou de dépasser l’intelligence humaine, serait déjà une réalité.</p>
-                <a href="https://www.lerevenu.com/reussir-bourse/avis-des-pros/l-intelligence-artificielle-generale-une-realite-d-apres-le-patron-de-nvidia/" target="_blank" class="bouton" style="padding: 5px 15px; font-size: 0.8rem;">Lire l'article</a>
-            </div>
-            <div class="card">
-                <h3>IA et cybersécurité</h3>
-                <img src="agent-ia.png" alt="Image illustrant l'utilisation d'agents IA en cybersécurité" style="width:auto; height:auto; margin-bottom:10px;">
-                <p>Cybersécurité : Les agents IA redéfinissent la sécurité applicative et les centres d’opérations, les start-up accélèrent.</p>
-                <a href="https://www.usine-digitale.fr/cybersecurite/cybersecurite-les-agents-ia-redefinissent-la-securite-applicative-et-les-centres-doperations-les-start-up-accelerent.7DY54NKEERDD7G3PYHDRAW2GVM.html" target="_blank" class="bouton" style="padding: 5px 15px; font-size: 0.8rem;">Lire l'article</a>
+        <section class="vh-panel vh-definition" aria-labelledby="definition-veille">
+            <span class="vh-overline">Comprendre la démarche</span>
+            <h2 id="definition-veille">Qu'est-ce que la veille technologique ?</h2>
+            <p>La <strong>veille technologique</strong> consiste à rechercher, sélectionner, vérifier et analyser régulièrement des informations sur les évolutions d'un domaine technique. Il ne s'agit pas seulement de lire des actualités : l'objectif est de comprendre les nouveautés, d'évaluer leur intérêt et de pouvoir les appliquer dans un contexte professionnel.</p>
+            <p>En BTS SIO, option SISR, elle permet notamment de suivre les changements liés aux systèmes, aux réseaux, au cloud et à la cybersécurité.</p>
+            <ul class="vh-benefits">
+                <li><strong>Rester à jour</strong> sur les outils, les fonctionnalités et les bonnes pratiques.</li>
+                <li><strong>Anticiper les évolutions</strong> pouvant influencer l'administration et la sécurité d'un parc informatique.</li>
+                <li><strong>Développer son esprit d'analyse</strong> en confrontant plusieurs sources et en distinguant les annonces des usages réels.</li>
+            </ul>
+        </section>
+
+        <section class="vh-panel" aria-labelledby="demarche-veille">
+            <span class="vh-overline">Ma méthode</span>
+            <h2 id="demarche-veille">Comment j'organise ma veille ?</h2>
+            <p>Je m'appuie sur des sources professionnelles, de la documentation technique et des publications spécialisées. Pour chaque sujet, je cherche à identifier ce qui change, les avantages possibles, les limites et les conséquences pour un technicien ou un administrateur systèmes et réseaux.</p>
+            <div class="vh-steps">
+                <div class="vh-step"><span class="vh-step-number">1</span><h3>Collecter</h3><p>Repérer les informations pertinentes dans la documentation officielle et la presse informatique.</p></div>
+                <div class="vh-step"><span class="vh-step-number">2</span><h3>Vérifier</h3><p>Comparer les sources, contrôler la date de publication et distinguer les faits des annonces.</p></div>
+                <div class="vh-step"><span class="vh-step-number">3</span><h3>Analyser</h3><p>Résumer l'évolution, en comprendre l'impact et la relier à des situations professionnelles.</p></div>
             </div>
         </section>
 
-        <h2 style="text-align:center; color:#ffffff; margin-top:50px;">INFRASTRUCTURE & RÉSEAUX</h2>
-        <div class="divider"></div>
-        <section class="options-container">
-            <div class="card">
-                <h3>Wi-Fi 7 (802.11be)</h3>
-                <img src="wi-fi.jpg" alt="Image illustrant la technologie Wi-Fi 7 (802.11be)" style="width:auto; height:auto; margin-bottom:10px;">
-                <p>La nouvelle norme promettant des débits et une latence révolutionnaires pour le LAN.</p>
-                <a href="https://www.numerama.com/tech/756711-wi-fi-7-questions-sur-le-futur-du-wi-fi.html" target="_blank" class="bouton" style="padding: 5px 15px; font-size: 0.8rem;">Lire l'article</a>
-            </div>
-            <div class="card">
-                <h3>Sovereign Cloud</h3>
-                <img src="sovereign.png" alt="Image illustrant l'offre European Sovereign Cloud d'AWS" style="width:auto; height:auto; margin-bottom:10px;">
-                <p>Annoncée fin 2023, l'offre European Sovereign Cloud du fournisseur cloud américain est désormais disponible pour tous les utilisateurs. Une solution qu'AWS conseille aux clients soucieux de souveraineté numérique mais qui n'est pas étanche à l'extraterritorialité des lois.</p>
-                <a href="https://www.lemondeinformatique.fr/actualites/lire-aws-lance-finalement-son-offre-sovereign-cloud-en-europe-99048.html" target="_blank" class="bouton" style="padding: 5px 15px; font-size: 0.8rem;">Lire l'article</a>
-            </div>
-            <div class="card">
-                <h3>Apache Airflow® 3.0 arrive</h3>
-                <img src="apache_airflow.jpg" alt="Image illustrant la plateforme Apache Airflow® 3.0" style="width:auto; height:auto; margin-bottom:10px;">
-                <p>Apache Airflow est une plateforme open-source qui aide les utilisateurs à créer, planifier et contrôler les flux de données de manière programmatique. </p>
-                <a href="https://www.datacamp.com/fr/blog/apache-airflow-3-0" target="_blank" class="bouton" style="padding: 5px 15px; font-size: 0.8rem;">Lire l'article</a>
-            </div>
-            <div class="card">
-                <h3>Cyberattaques</h3>
-                <img src="euro.jpg" alt="Image illustrant la cyberattaque contre la Commission européenne" style="width:auto; height:auto; margin-bottom:10px;">
-                <p>La Commission européenne a été piratée : c’est déjà la 2ᵉ cyberattaque de 2026</p>
-                <a href="https://www.01net.com/actualites/commission-europeenne-piratee-plus-350-go-donnees-compromises.html" target="_blank" class="bouton" style="padding: 5px 15px; font-size: 0.8rem;">Lire l'article</a>
-            </div>
+        <section class="vh-panel" aria-labelledby="outils-veille">
+            <span class="vh-overline">Outils et ressources</span>
+            <h2 id="outils-veille">Les sources que j'utilise</h2>
+            <p>J'utilise notamment <strong>Feedly</strong> pour regrouper des flux d'actualité, <strong>Le Monde Informatique</strong> et <strong>L'Informaticien</strong> pour suivre l'actualité IT, ainsi que <strong>LinkedIn</strong> et <strong>YouTube</strong> pour consulter des publications professionnelles et des contenus spécialisés. Pour les aspects techniques, je privilégie également la <strong>documentation officielle des éditeurs</strong>.</p>
+            <ul class="vh-sources" aria-label="Mes sources de veille">
+                <li>Feedly</li><li>Le Monde Informatique</li><li>L'Informaticien</li><li>LinkedIn</li><li>YouTube</li><li>Documentation officielle</li>
+            </ul>
         </section>
 
-    
+        <section aria-labelledby="sujets-veille">
+            <h2 id="sujets-veille" class="vh-topic-heading">Mes sujets de veille</h2>
+            <p class="vh-topic-intro">Chaque sujet est présenté sous forme de carte. En cliquant dessus, on accède à une page dédiée qui présente la problématique, les points étudiés et les ressources consultées.</p>
+            <div class="vh-topic-grid">
+                <article class="vh-topic-card">
+                    <span class="vh-topic-label">Administration système · Déploiement</span>
+                    <h3>Microsoft Intune &amp; Windows Autopilot</h3>
+                    <p>Comment automatiser et standardiser la préparation des postes Windows en entreprise, tout en réduisant les interventions manuelles ?</p>
+                    <p class="vh-question"><strong>Problématique :</strong> Comment une équipe informatique peut-elle standardiser la préparation des postes Windows et réduire les interventions manuelles grâce à Microsoft Intune ?</p>
+                    <a class="vh-topic-link" href="intune.html" aria-label="Consulter ma veille Microsoft Intune et Windows Autopilot">Découvrir cette veille &nbsp;→</a>
+                </article>
+                <!-- Pour ajouter un sujet plus tard : dupliquer l'article.vh-topic-card ci-dessus,
+                     personnaliser son contenu et pointer le lien vers sa nouvelle page HTML. -->
+            </div>
+            <p class="vh-note">Cette rubrique pourra accueillir d'autres sujets de veille au cours de ma formation.</p>
+        </section>
     </main>
 
-    <footer>
+<footer>
         <nav>
              <ul>
                 <li><a href="https://www.instagram.com/ch3ick952/" target="_blank"><img src="../img/logo_insta.png" alt="Instagram" class="logo"></a></li>
