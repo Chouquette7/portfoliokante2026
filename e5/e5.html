@@ -1,213 +1,175 @@
 <!DOCTYPE html>
+
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../style.css">
-    <title>Épreuve E5 - KANTE Cheick</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="../style.css" rel="stylesheet"/>
+<title>Épreuve E5 - KANTE Cheick</title>
 </head>
 <body>
-    <div class="background"></div>
-
-    <header>
-        <nav class="menu">
-            <div class="nav-logo">KANTE Cheick Omar</div>
-            <ul>
-                <li><a href="../index.html">Accueil</a></li>
-                <li><a href="../propos/propos.html">A propos de moi</a></li>
-                <li><a href="../etudes/etudes.html">Etudes</a></li>
-                <li><a href="e5.html">Epreuve E5</a></li>
-                <li><a href="../e6/e6.html">Epreuve E6</a></li>
-                <li><a href="../veille/veille.html">Veille technologique</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
-        <div class="introduction">
-            <h1>Épreuve E5</h1>
-            <p>L'épreuve E5 vise à évaluer la capacité du candidat à répondre aux besoins d'une organisation en concevant, déployant et maintenant des solutions d'infrastructure réseau et système.<br><br>Elle se déroule sous la forme d'une présentation orale de 30 minutes s'appuyant sur un dossier technique. Le jury évalue ma maîtrise des compétences du référentiel SISR à travers les réalisations présentées dans mon Tableau de Synthèse.</p>
-        </div>
-
-        <section class="presentation">
-            <h5>Aperçu de mon Tableau de Synthèse</h5>
-            <!-- Remplacer le chemin du PDF dans src et href. -->
-            <iframe
-                src="../docs/Tableau de compétence E4.pdf"
-                title="Aper&ccedil;u du tableau de synth&egrave;se"
-                style="width: 100%; height: 70vh; border: 0;"
-                loading="lazy">
-            </iframe>
-            <div class="bouton-container small-container">
-                <a href="../docs/Tableau de compétence E4.pdf" class="bouton" download>T&eacute;l&eacute;charger le PDF</a>
-            </div>
-        </section>
-
-
-        <h2 class="section-title">Réalisations en cours de formation</h2>
-        <div class="divider"></div>
-
-        <section class="project-list">
-            <article class="project-card">
-                <div class="project-header">
-                    <span class="project-tag">Active Directory</span>
-                    <h3>Gestion des comptes et automatisation PowerShell</h3>
-                </div>
-                <p>Le TP PowerShell met en avant la gestion des utilisateurs Active Directory, la création de comptes, l’appartenance à des groupes, la désactivation d’un compte et la génération de rapports CSV pour faciliter le contrôle administratif.</p>
-                <ul class="project-skills">
-                    <li>Créer et vérifier des comptes utilisateurs</li>
-                    <li>Gérer des groupes AD</li>
-                    <li>Désactiver un compte utilisateur</li>
-                    <li>Exporter des rapports de contrôle</li>
-                </ul>
-                <div class="project-links">
-                    <a href="../docs/CR_TP_PowerShell_KANTE_Cheick.pptx" class="bouton">Voir le support</a>
-                </div>
-            </article>
-
-            <article class="project-card">
-                <div class="project-header">
-                    <span class="project-tag">Réseau invité</span>
-                    <h3>Segmentation et diagnostic réseau avec Cisco</h3>
-                </div>
-                <p>Le TP Cisco contient une partie réseau invité et serveur DHCP autonome. La séparation des sous-réseaux, les routes statiques et les tests de connectivité participent à la compréhension des flux et au diagnostic d’un service réseau.</p>
-                <ul class="project-skills">
-                    <li>Identifier les chemins réseau</li>
-                    <li>Contrôler la connectivité entre segments</li>
-                    <li>Analyser un échec de ping</li>
-                    <li>Utiliser traceroute pour vérifier les sauts</li>
-                </ul>
-                <div class="project-links">
-                    <a href="../docs/TP_Cisco_DHCP_KANTE_Cheick.pdf" class="bouton" target="_blank">Voir le PDF</a>
-                    <a href="../docs/TP_Cisco_DHCP_KANTE_Cheick.docx" class="bouton">Télécharger le DOCX</a>
-                </div>
-            </article>
-
-            <article class="project-card">
-                <div class="project-header">
-                    <span class="project-tag">Infrastructure</span>
-                    <h3>Infrastructure virtualisée et règles de communication</h3>
-                </div>
-                <p>Le projet RTR-INFRA permet de travailler la séparation des interfaces, le routage, le NAT et la mise en relation de machines virtuelles. Ces éléments sont essentiels pour comprendre la surface d’exposition d’une infrastructure.</p>
-                <ul class="project-skills">
-                    <li>Administrer des interfaces Linux</li>
-                    <li>Comprendre les flux entre réseaux</li>
-                    <li>Configurer une passerelle</li>
-                    <li>Documenter une architecture</li>
-                </ul>
-                <div class="project-links">
-                    <a href="../docs/Livrable_RTR_INFRA_KANTE_Cheick.pdf" class="bouton" target="_blank">Voir le livrable</a>
-                </div>
-            </article>
-
-            <article class="project-card">
-                <div class="project-header">
-                    <span class="project-tag">Infrastructure</span>
-                    <h3>RTR Infra</h3>
-                </div>
-                <p>Mise en place d’une infrastructure virtualisée avec routage, NAT et communication entre machines virtuelles.</p>
-                <div class="project-links">
-                    <a href="../docs/Livrable_RTR_INFRA_KANTE_Cheick.pdf" class="bouton">Voir le livrable</a>
-                </div>
-            </article>
-
-            <article class="project-card">
-                <div class="project-header">
-                    <span class="project-tag">Active Directory</span>
-                    <h3>Mise en place d’un AD</h3>
-                </div>
-                <p>Mise en place d’un annuaire Active Directory pour centraliser la gestion des utilisateurs et des ressources du domaine.</p>
-            </article>
-
-            <article class="project-card">
-                <div class="project-header">
-                    <span class="project-tag">SQL / Python</span>
-                    <h3>Création d’un jeu en SQL et en Python</h3>
-                </div>
-                <p>Création d’un jeu associant Python pour la logique du programme et SQL pour la gestion des données.</p>
-            </article>
-
-            <article class="project-card">
-                <div class="project-header">
-                    <span class="project-tag">Cisco / DHCP</span>
-                    <h3>Configuration d’un serveur DHCP sur Cisco</h3>
-                </div>
-                <p>Configuration d’un serveur DHCP dans un environnement Cisco pour l’attribution automatique des paramètres réseau aux postes clients.</p>
-                <div class="project-links">
-                    <a href="../docs/TP_Cisco_DHCP_KANTE_Cheick.pdf" class="bouton">Voir le PDF</a>
-                    <a href="../docs/TP_Cisco_DHCP_KANTE_Cheick.docx" class="bouton">Télécharger le DOCX</a>
-                </div>
-            </article>
-
-            <article class="project-card">
-                <div class="project-header">
-                    <span class="project-tag">GLPI / LDAP</span>
-                    <h3>Sécurisation des accès et support utilisateur avec GLPI</h3>
-                </div>
-                <p>Le projet OCS-GLPI intègre une liaison LDAP, l’import d’utilisateurs, la gestion de tickets et le suivi des interventions. Il permet de travailler la traçabilité des incidents et la séparation des rôles entre utilisateur, administrateur et technicien.</p>
-                <ul class="project-skills">
-                    <li>Authentification via annuaire LDAP</li>
-                    <li>Gestion des profils et utilisateurs</li>
-                    <li>Suivi d’un incident jusqu’à sa clôture</li>
-                    <li>Documentation des preuves et des actions</li>
-                </ul>
-                <div class="project-links">
-                    <a href="../docs/TP_OCS_GLPI_KANTE_Cheick.pdf" class="bouton" target="_blank">Voir le PDF</a>
-                    <a href="../docs/TP_OCS_GLPI_KANTE_Cheick.docx" class="bouton">Télécharger le DOCX</a>
-                </div>
-            </article>
-        </section>
-
-        <h2 class="section-title">Réalisations en milieu professionnel</h2>
-        <div class="divider"></div>
-
-        <section class="project-list">
-            <article class="project-card">
-                <div class="project-header">
-                    <span class="project-tag">Documentation</span>
-                    <h3>Revue des procédures des systèmes d’information</h3>
-                </div>
-                <p>Revue et actualisation des procédures des systèmes d’information pour maintenir une documentation claire et à jour.</p>
-            </article>
-
-            <article class="project-card">
-                <div class="project-header">
-                    <span class="project-tag">Ivanti / Intune</span>
-                    <h3>Transition d’Ivanti vers Microsoft Intune</h3>
-                </div>
-                <p>Participation à la transition d’Ivanti vers Microsoft Intune pour la gestion des postes de travail.</p>
-            </article>
-
-            <article class="project-card">
-                <div class="project-header">
-                    <span class="project-tag">Microsoft Intune</span>
-                    <h3>Assistance à la mise au point du master Intune</h3>
-                </div>
-                <p>Appui à la préparation de la configuration de référence des postes de travail dans Microsoft Intune.</p>
-            </article>
-
-            <article class="project-card">
-                <div class="project-header">
-                    <span class="project-tag">Parc informatique</span>
-                    <h3>Mise à jour des PC du parc informatique</h3>
-                </div>
-                <p>Mise à jour des postes du parc informatique dans le cadre de leur maintenance.</p>
-            </article>
-        </section>
-
-      
-
-    
-    </main>
-
-    <footer>
-        <nav>
-             <ul>
-                <li><a href="https://www.instagram.com/ch3ick952/" target="_blank"><img src="../img/logo_insta.png" alt="Logo Instagram" class="logo"></a></li>
-                <li><a href="https://www.linkedin.com/in/cheick-kante-21919a336" target="_blank"><img src="../img/logo_ln.png" alt="Logo LinkedIn" class="logo"></a></li>
-            </ul>
-        </nav>
-        <p>&copy; 2026 KANTE Cheick Omar. Tous droits réservés</p>
-    </footer>
-</body>
+<div class="background"></div>
+<header><nav aria-label="Navigation principale"><a class="brand" href="../index.html">CK<b>.</b> / INFRA</a><ul><li><a href="../index.html">Accueil</a></li><li><a href="../propos/propos.html">À propos</a></li><li><a href="../etudes/etudes.html">Études</a></li><li><a aria-current="page" href="../e5/e5.html">Épreuve E5</a></li><li><a href="../e6/e6.html">Épreuve E6</a></li><li><a href="../veille/veille.html">Veille technologique</a></li></ul></nav></header>
+<main class="page-content">
+<div class="introduction">
+<h1>Épreuve E5</h1>
+<p>L'épreuve E5 vise à évaluer la capacité du candidat à répondre aux besoins d'une organisation en concevant, déployant et maintenant des solutions d'infrastructure réseau et système.<br/><br/>Elle se déroule sous la forme d'une présentation orale de 30 minutes s'appuyant sur un dossier technique. Le jury évalue ma maîtrise des compétences du référentiel SISR à travers les réalisations présentées dans mon Tableau de Synthèse.</p>
+</div>
+<section class="presentation reveal">
+<h5>Aperçu de mon Tableau de Synthèse</h5>
+<!-- Remplacer le chemin du PDF dans src et href. -->
+<iframe loading="lazy" src="../docs/Tableau de compétence E4.pdf" style="width: 100%; height: 70vh; border: 0;" title="Aperçu du tableau de synthèse">
+</iframe>
+<div class="bouton-container small-container">
+<a class="bouton" download="" href="../docs/Tableau de compétence E4.pdf">Télécharger le PDF</a>
+</div>
+</section>
+<div aria-label="Filtrer les réalisations" class="filters"><button aria-pressed="true" class="active" data-filter="all">Toutes</button><button aria-pressed="false" data-filter="school">Formation</button><button aria-pressed="false" data-filter="pro">Entreprise</button></div><h2 class="section-title" data-group="school">Réalisations en cours de formation</h2>
+<div class="divider" data-group="school"></div>
+<section class="project-list reveal" data-group="school">
+<article class="project-card">
+<div class="project-header">
+<span class="project-tag">Active Directory</span>
+<h3>Gestion des comptes et automatisation PowerShell</h3>
+</div>
+<p>Le TP PowerShell met en avant la gestion des utilisateurs Active Directory, la création de comptes, l’appartenance à des groupes, la désactivation d’un compte et la génération de rapports CSV pour faciliter le contrôle administratif.</p>
+<ul class="project-skills">
+<li>Créer et vérifier des comptes utilisateurs</li>
+<li>Gérer des groupes AD</li>
+<li>Désactiver un compte utilisateur</li>
+<li>Exporter des rapports de contrôle</li>
+</ul>
+<div class="project-links">
+<a class="bouton" href="../docs/CR_TP_PowerShell_KANTE_Cheick.pptx">Voir le support</a>
+</div>
+<button class="open project-detail" type="button">Ouvrir le dossier ↗</button></article>
+<article class="project-card">
+<div class="project-header">
+<span class="project-tag">Réseau invité</span>
+<h3>Segmentation et diagnostic réseau avec Cisco</h3>
+</div>
+<p>Le TP Cisco contient une partie réseau invité et serveur DHCP autonome. La séparation des sous-réseaux, les routes statiques et les tests de connectivité participent à la compréhension des flux et au diagnostic d’un service réseau.</p>
+<ul class="project-skills">
+<li>Identifier les chemins réseau</li>
+<li>Contrôler la connectivité entre segments</li>
+<li>Analyser un échec de ping</li>
+<li>Utiliser traceroute pour vérifier les sauts</li>
+</ul>
+<div class="project-links">
+<a class="bouton" href="../docs/TP_Cisco_DHCP_KANTE_Cheick.pdf" rel="noopener noreferrer" target="_blank">Voir le PDF</a>
+<a class="bouton" href="../docs/TP_Cisco_DHCP_KANTE_Cheick.docx">Télécharger le DOCX</a>
+</div>
+<button class="open project-detail" type="button">Ouvrir le dossier ↗</button></article>
+<article class="project-card">
+<div class="project-header">
+<span class="project-tag">Infrastructure</span>
+<h3>Infrastructure virtualisée et règles de communication</h3>
+</div>
+<p>Le projet RTR-INFRA permet de travailler la séparation des interfaces, le routage, le NAT et la mise en relation de machines virtuelles. Ces éléments sont essentiels pour comprendre la surface d’exposition d’une infrastructure.</p>
+<ul class="project-skills">
+<li>Administrer des interfaces Linux</li>
+<li>Comprendre les flux entre réseaux</li>
+<li>Configurer une passerelle</li>
+<li>Documenter une architecture</li>
+</ul>
+<div class="project-links">
+<a class="bouton" href="../docs/Livrable_RTR_INFRA_KANTE_Cheick.pdf" rel="noopener noreferrer" target="_blank">Voir le livrable</a>
+</div>
+<button class="open project-detail" type="button">Ouvrir le dossier ↗</button></article>
+<article class="project-card">
+<div class="project-header">
+<span class="project-tag">Infrastructure</span>
+<h3>RTR Infra</h3>
+</div>
+<p>Mise en place d’une infrastructure virtualisée avec routage, NAT et communication entre machines virtuelles.</p>
+<div class="project-links">
+<a class="bouton" href="../docs/Livrable_RTR_INFRA_KANTE_Cheick.pdf">Voir le livrable</a>
+</div>
+<button class="open project-detail" type="button">Ouvrir le dossier ↗</button></article>
+<article class="project-card">
+<div class="project-header">
+<span class="project-tag">Active Directory</span>
+<h3>Mise en place d’un AD</h3>
+</div>
+<p>Mise en place d’un annuaire Active Directory pour centraliser la gestion des utilisateurs et des ressources du domaine.</p>
+<button class="open project-detail" type="button">Ouvrir le dossier ↗</button></article>
+<article class="project-card">
+<div class="project-header">
+<span class="project-tag">SQL / Python</span>
+<h3>Création d’un jeu en SQL et en Python</h3>
+</div>
+<p>Création d’un jeu associant Python pour la logique du programme et SQL pour la gestion des données.</p>
+<button class="open project-detail" type="button">Ouvrir le dossier ↗</button><a class="bouton" href="../docs/Mode_operatoire_Projet_Pokemon.pdf">Voir le mode opératoire PDF</a></article>
+<article class="project-card">
+<div class="project-header">
+<span class="project-tag">Cisco / DHCP</span>
+<h3>Configuration d’un serveur DHCP sur Cisco</h3>
+</div>
+<p>Configuration d’un serveur DHCP dans un environnement Cisco pour l’attribution automatique des paramètres réseau aux postes clients.</p>
+<div class="project-links">
+<a class="bouton" href="../docs/TP_Cisco_DHCP_KANTE_Cheick.pdf">Voir le PDF</a>
+<a class="bouton" href="../docs/TP_Cisco_DHCP_KANTE_Cheick.docx">Télécharger le DOCX</a>
+</div>
+<button class="open project-detail" type="button">Ouvrir le dossier ↗</button></article>
+<article class="project-card">
+<div class="project-header">
+<span class="project-tag">GLPI / LDAP</span>
+<h3>Sécurisation des accès et support utilisateur avec GLPI</h3>
+</div>
+<p>Le projet OCS-GLPI intègre une liaison LDAP, l’import d’utilisateurs, la gestion de tickets et le suivi des interventions. Il permet de travailler la traçabilité des incidents et la séparation des rôles entre utilisateur, administrateur et technicien.</p>
+<ul class="project-skills">
+<li>Authentification via annuaire LDAP</li>
+<li>Gestion des profils et utilisateurs</li>
+<li>Suivi d’un incident jusqu’à sa clôture</li>
+<li>Documentation des preuves et des actions</li>
+</ul>
+<div class="project-links">
+<a class="bouton" href="../docs/TP_OCS_GLPI_KANTE_Cheick.pdf" rel="noopener noreferrer" target="_blank">Voir le PDF</a>
+<a class="bouton" href="../docs/TP_OCS_GLPI_KANTE_Cheick.docx">Télécharger le DOCX</a>
+</div>
+<button class="open project-detail" type="button">Ouvrir le dossier ↗</button></article>
+</section>
+<h2 class="section-title" data-group="pro">Réalisations en milieu professionnel</h2>
+<div class="divider" data-group="pro"></div>
+<section class="project-list reveal" data-group="pro">
+<article class="project-card">
+<div class="project-header">
+<span class="project-tag">Documentation</span>
+<h3>Revue des procédures des systèmes d’information</h3>
+</div>
+<p>Revue et actualisation des procédures des systèmes d’information pour maintenir une documentation claire et à jour.</p>
+<button class="open project-detail" type="button">Ouvrir le dossier ↗</button></article>
+<article class="project-card">
+<div class="project-header">
+<span class="project-tag">Ivanti / Intune</span>
+<h3>Transition d’Ivanti vers Microsoft Intune</h3>
+</div>
+<p>Participation à la transition d’Ivanti vers Microsoft Intune pour la gestion des postes de travail.</p>
+<button class="open project-detail" type="button">Ouvrir le dossier ↗</button></article>
+<article class="project-card">
+<div class="project-header">
+<span class="project-tag">Microsoft Intune</span>
+<h3>Assistance à la mise au point du master Intune</h3>
+</div>
+<p>Appui à la préparation de la configuration de référence des postes de travail dans Microsoft Intune.</p>
+<button class="open project-detail" type="button">Ouvrir le dossier ↗</button></article>
+<article class="project-card">
+<div class="project-header">
+<span class="project-tag">Parc informatique</span>
+<h3>Mise à jour des PC du parc informatique</h3>
+</div>
+<p>Mise à jour des postes du parc informatique dans le cadre de leur maintenance.</p>
+<button class="open project-detail" type="button">Ouvrir le dossier ↗</button></article>
+</section>
+</main>
+<footer>
+<nav>
+<ul>
+<li><a href="https://www.instagram.com/ch3ick952/" rel="noopener noreferrer" target="_blank"><img alt="Logo Instagram" class="logo" src="../img/logo_insta.png"/></a></li>
+<li><a href="https://www.linkedin.com/in/cheick-kante-21919a336" rel="noopener noreferrer" target="_blank"><img alt="Logo LinkedIn" class="logo" src="../img/logo_ln.png"/></a></li>
+</ul>
+</nav>
+<p>© 2026 KANTE Cheick Omar. Tous droits réservés</p>
+</footer>
+<script defer="True" src="../site.js"></script></body>
 </html>
